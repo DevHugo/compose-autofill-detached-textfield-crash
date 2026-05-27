@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="1" failures="1" errors="0" skipped="0" time="5.415" timestamp="2026-05-27T09:01:37" hostname="localhost">
+  <testsuite name="com.example.reproducer.DetachedAutofillCrashTest" tests="1" failures="1" errors="0" skipped="0" time="4.635" timestamp="2026-05-27T09:01:37" hostname="localhost">
+    <properties>
+      <property name="device" value="Small_Phone_-_Android_8(AVD) - 8.0.0" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="autofillTap_afterTextFieldDetached_crashesApp" classname="com.example.reproducer.DetachedAutofillCrashTest" time="4.635">
+      <failure>java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException "LayoutNode should be attached to an owner"
+The app process died after tapping AUTOFILL on a detached TextField.
+Fix: guard requestAutofill() with an isAttached check before calling requireOwner().
+at org.junit.Assert.fail(Assert.java:89)
+at com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

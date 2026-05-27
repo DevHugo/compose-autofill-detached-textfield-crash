@@ -1,0 +1,7 @@
+com.example.reproducer.app-pngs-0 /private/tmp/reproducer/app/build/generated/res/pngs/debug
+com.example.reproducer.app-updated_navigation_xml-1 /private/tmp/reproducer/app/build/generated/updated_navigation_xml/debug
+com.example.reproducer.app-packageDebugResources-2 /private/tmp/reproducer/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.reproducer.app-packageDebugResources-3 /private/tmp/reproducer/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.reproducer.app-debug-4 /private/tmp/reproducer/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.reproducer.app-debug-5 /private/tmp/reproducer/app/src/debug/res
+com.example.reproducer.app-main-6 /private/tmp/reproducer/app/src/main/res

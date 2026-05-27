@@ -1,0 +1,45 @@
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.example.reproducer.DetachedAutofillCrashTest:
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: test=autofillTap_afterTextFieldDetached_crashesApp
+INSTRUMENTATION_STATUS: class=com.example.reproducer.DetachedAutofillCrashTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+Error in autofillTap_afterTextFieldDetached_crashesApp(com.example.reproducer.DetachedAutofillCrashTest):
+java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException "LayoutNode should be attached to an owner"
+The app process died after tapping AUTOFILL on a detached TextField.
+Fix: guard requestAutofill() with an isAttached check before calling requireOwner().
+at org.junit.Assert.fail(Assert.java:89)
+at com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)
+
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: test=autofillTap_afterTextFieldDetached_crashesApp
+INSTRUMENTATION_STATUS: class=com.example.reproducer.DetachedAutofillCrashTest
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException "LayoutNode should be attached to an owner"
+The app process died after tapping AUTOFILL on a detached TextField.
+Fix: guard requestAutofill() with an isAttached check before calling requireOwner().
+at org.junit.Assert.fail(Assert.java:89)
+at com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)
+
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 4.642
+There was 1 failure:
+1) autofillTap_afterTextFieldDetached_crashesApp(com.example.reproducer.DetachedAutofillCrashTest)
+java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException "LayoutNode should be attached to an owner"
+The app process died after tapping AUTOFILL on a detached TextField.
+Fix: guard requestAutofill() with an isAttached check before calling requireOwner().
+at org.junit.Assert.fail(Assert.java:89)
+at com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1
+

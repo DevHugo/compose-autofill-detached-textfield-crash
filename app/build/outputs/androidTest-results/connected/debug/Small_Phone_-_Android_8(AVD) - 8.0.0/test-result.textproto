@@ -1,0 +1,82 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-05-27T09:01:37.189773Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 1
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: FAILED
+test_result {
+  test_case {
+    test_class: "DetachedAutofillCrashTest"
+    test_package: "com.example.reproducer"
+    test_method: "autofillTap_afterTextFieldDetached_crashesApp"
+    start_time {
+      seconds: 1779872491
+      nanos: 759000000
+    }
+    end_time {
+      seconds: 1779872496
+      nanos: 397000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: FAILED
+  error {
+    error_message: "java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException \"LayoutNode should be attached to an owner\"\nThe app process died after tapping AUTOFILL on a detached TextField.\nFix: guard requestAutofill() with an isAttached check before calling requireOwner().\nat org.junit.Assert.fail(Assert.java:89)\nat com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)\n"
+    error_type: "java.lang.AssertionError"
+    stack_trace: "java.lang.AssertionError: CRASH REPRODUCED: IllegalStateException \"LayoutNode should be attached to an owner\"\nThe app process died after tapping AUTOFILL on a detached TextField.\nFix: guard requestAutofill() with an isAttached check before calling requireOwner().\nat org.junit.Assert.fail(Assert.java:89)\nat com.example.reproducer.DetachedAutofillCrashTest.autofillTap_afterTextFieldDetached_crashesApp(DetachedAutofillCrashTest.kt:110)\n"
+  }
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/private/tmp/reproducer/app/build/outputs/androidTest-results/connected/debug/Small_Phone_-_Android_8(AVD) - 8.0.0/logcat-com.example.reproducer.DetachedAutofillCrashTest-autofillTap_afterTextFieldDetached_crashesApp.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/private/tmp/reproducer/app/build/outputs/androidTest-results/connected/debug/Small_Phone_-_Android_8(AVD) - 8.0.0/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/private/tmp/reproducer/app/build/outputs/androidTest-results/connected/debug/Small_Phone_-_Android_8(AVD) - 8.0.0/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/private/tmp/reproducer/app/build/outputs/androidTest-results/connected/debug/Small_Phone_-_Android_8(AVD) - 8.0.0/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/private/tmp/reproducer/app/build/outputs/androidTest-results/connected/debug/Small_Phone_-_Android_8(AVD) - 8.0.0/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

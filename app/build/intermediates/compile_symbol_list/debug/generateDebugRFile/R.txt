@@ -1,0 +1,2 @@
+int style Theme_AppCompat 0x0
+int xml autofill_service 0x0

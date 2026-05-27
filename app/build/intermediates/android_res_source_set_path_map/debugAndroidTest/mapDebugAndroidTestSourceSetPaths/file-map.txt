@@ -1,0 +1,4 @@
+com.example.reproducer.test.app-updated_navigation_xml-0 /private/tmp/reproducer/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.example.reproducer.test.app-packageDebugAndroidTestResources-1 /private/tmp/reproducer/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/merged.dir
+com.example.reproducer.test.app-packageDebugAndroidTestResources-2 /private/tmp/reproducer/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/stripped.dir
+com.example.reproducer.test.app-debugAndroidTest-3 /private/tmp/reproducer/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
