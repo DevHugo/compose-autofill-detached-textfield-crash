@@ -1,3 +1,0 @@
-com.example.reproducer
-style Theme_AppCompat
-xml autofill_service
